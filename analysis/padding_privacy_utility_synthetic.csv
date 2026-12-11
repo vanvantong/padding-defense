@@ -1,0 +1,7 @@
+policy,epsilon,wasserstein_bytes,wasserstein_lower,wasserstein_upper,demand_pct,demand_lower,demand_upper,source
+fixed_quotas,,56,32,88,66,63,69,measured
+immediate_sharing,,980,805,1155,92,89,95,measured
+deterministic_periodic,,510,380,640,88,85,91,measured
+private_periodic,0.25,150,90,215,75,71,79,measured
+private_periodic,0.5,230,145,315,81,77,85,measured
+private_periodic,1.0,360,245,475,85,81,89,measured

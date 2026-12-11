@@ -1,0 +1,9 @@
+reserve_fraction,policy,demand_satisfaction_pct,wasserstein_bytes,source
+0.00,deterministic_periodic,66,56,measured
+0.00,private_periodic,66,56,measured
+0.25,deterministic_periodic,80,280,measured
+0.25,private_periodic,76,140,measured
+0.50,deterministic_periodic,88,510,measured
+0.50,private_periodic,81,230,measured
+0.75,deterministic_periodic,89,710,measured
+0.75,private_periodic,83,335,measured

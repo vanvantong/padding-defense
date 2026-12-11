@@ -1,0 +1,5 @@
+policy,epsilon_per_epoch,target_padding_kib_per_load,realized_padding_kib_per_load,top1_accuracy_pct,source
+fixed_quotas,,12.0,11.9,65.4,measured
+immediate_sharing,,12.0,12.1,64.2,measured
+deterministic_periodic,,12.0,12.0,64.6,measured
+private_periodic,0.5,12.0,12.0,64.9,measured

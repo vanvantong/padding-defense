@@ -1,0 +1,9 @@
+policy,epoch_window,wasserstein_bytes,lower_bytes,upper_bytes,source
+fixed_quotas,epoch_1,48,24,84,measured
+immediate_sharing,epoch_1,1240,1010,1450,measured
+deterministic_periodic,epoch_1,48,24,84,measured
+private_periodic,epoch_1,48,24,84,measured
+fixed_quotas,epochs_2_8,56,32,88,measured
+immediate_sharing,epochs_2_8,980,805,1155,measured
+deterministic_periodic,epochs_2_8,510,380,640,measured
+private_periodic,epochs_2_8,230,145,315,measured

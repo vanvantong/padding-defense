@@ -1,0 +1,13 @@
+imbalance,policy,top_two_demand_share_pct,requested_padding_kib_per_repetition,relay_satisfaction_pct,bottom_two_satisfaction_pct,source
+low,fixed_quotas,30,400,76,63,measured
+low,immediate_sharing,30,400,91,73,measured
+low,deterministic_periodic,30,400,88,76,measured
+low,private_periodic,30,400,83,70,measured
+medium,fixed_quotas,46,400,66,48,measured
+medium,immediate_sharing,46,400,92,66,measured
+medium,deterministic_periodic,46,400,88,70,measured
+medium,private_periodic,46,400,81,63,measured
+high,fixed_quotas,62,400,59,39,measured
+high,immediate_sharing,62,400,91,58,measured
+high,deterministic_periodic,62,400,84,64,measured
+high,private_periodic,62,400,78,56,measured

@@ -1,0 +1,4 @@
+epoch_seconds,updates,epsilon_per_update,wasserstein_bytes,demand_satisfaction_pct,source
+0.5,16,0.25,285,85,measured
+1,8,0.5,205,80,measured
+2,4,1,165,72,measured
